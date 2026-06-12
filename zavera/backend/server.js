@@ -5,7 +5,7 @@ require('dotenv').config();
 
 const express = require('express');
 const session = require('express-session');
-const path    = require('path');
+const path = require('path');
 
 const app = express();
 
@@ -17,12 +17,12 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
 app.use(session({
-  secret:            process.env.SESSION_SECRET || 'zavera_secret',
-  resave:            false,
+  secret: process.env.SESSION_SECRET || 'zavera_secret',
+  resave: false,
   saveUninitialized: false,
   cookie: {
     httpOnly: true,
-    maxAge:   24 * 60 * 60 * 1000 // 24 jam
+    maxAge: 24 * 60 * 60 * 1000 // 24 jam
   }
 }));
 
@@ -30,19 +30,19 @@ app.use(session({
 app.use('/uploads', express.static(path.join(__dirname, 'public/uploads')));
 
 // --- Static: serve frontend folder ---
-app.use(express.static(path.join(__dirname, '../frontend')));
+app.use(express.static(path.join(__dirname, 'frontend')));
 
 // --- API Routes ---
 app.use('/api/products', require('./routes/productRoutes'));
-app.use('/api/admin',    require('./routes/adminRoutes'));
+app.use('/api/admin', require('./routes/adminRoutes'));
 
-// --- SPA fallback: semua route non-API → index.html ---
+// --- SPA fallback ---
 app.get('/admin', (req, res) => {
-  res.sendFile(path.join(__dirname, '../frontend/admin.html'));
+  res.sendFile(path.join(__dirname, 'frontend', 'admin.html'));
 });
 
 app.get('*', (req, res) => {
-  res.sendFile(path.join(__dirname, '../frontend/index.html'));
+  res.sendFile(path.join(__dirname, 'frontend', 'index.html'));
 });
 
 // --- Start ---
