@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZAVÉRA | Elegance Born From Depth</title>
+  <meta name="description"
+    content="Discover Zavera — a premium fashion brand where inner elegance meets timeless design. Explore our exclusive collection of silk wear and accessories.">
+  <meta name="keywords" content="zavera, fashion, luxury, abaya, elegant, premium">
+
+  <!-- Fonts: Cormorant Garamond + Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ============================================================
+       HEADER / NAVBAR
+  ============================================================ -->
+  <header id="main-header">
+    <div class="container">
+      <nav>
+        <!-- Hamburger (mobile) -->
+        <div class="hamburger" id="hamburger" aria-label="Open menu" role="button">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <!-- Nav Links (desktop left) -->
+        <ul class="nav-links">
+          <li><a href="#collection">Collection</a></li>
+          <li><a href="#journal">Journal</a></li>
+          <li><a href="#about">Our Story</a></li>
+        </ul>
+
+        <!-- Logo (center) -->
+        <a href="#home" class="logo">ZAVÉRA</a>
+
+        <!-- Nav Icons (right) -->
+        <div class="nav-icons">
+          <button class="icon-btn" id="search-toggle" aria-label="Search" title="Search">
+            <i data-lucide="search"></i>
+          </button>
+          <div class="cart-trigger" id="cart-btn" aria-label="Shopping cart" role="button">
+            <i data-lucide="shopping-bag"></i>
+            <span class="cart-count" id="cart-count">0</span>
+          </div>
+
+
+        </div>
+      </nav>
+    </div>
+
+    <!-- Search Bar (expanded) -->
+    <div class="search-bar" id="search-bar">
+      <div class="container">
+        <div class="search-inner">
+          <i data-lucide="search"></i>
+          <input type="text" id="search-input" placeholder="Search for pieces..." autocomplete="off">
+          <button class="icon-btn" id="search-close"><i data-lucide="x"></i></button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="mobile-nav" id="mobile-nav">
+    <div class="mobile-nav-inner">
+      <a href="#home" class="mobile-logo">ZAVÉRA</a>
+      <ul>
+        <li><a href="#collection" class="mobile-link">Collection</a></li>
+        <li><a href="#journal" class="mobile-link">Journal</a></li>
+        <li><a href="#about" class="mobile-link">Our Story</a></li>
+        <li><a href="#contact" class="mobile-link">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       HERO SECTION
+  ============================================================ -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">2026 Collection</p>
+      <h1>ZAVÉRA</h1>
+      <p class="hero-tagline">Elegance Born From Depth</p>
+      <div class="hero-cta">
+        <a href="#collection" class="btn btn-outline">Explore Collection</a>
+      </div>
+    </div>
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       MARQUEE STRIP
+  ============================================================ -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>Premium Quality</span>
+      <span class="marquee-dot">·</span>
+      <span>Timeless Design</span>
+      <span class="marquee-dot">·</span>
+      <span>Ethical Craft</span>
+      <span class="marquee-dot">·</span>
+      <span>Inner Elegance</span>
+      <span class="marquee-dot">·</span>
+      <span>Premium Quality</span>
+      <span class="marquee-dot">·</span>
+      <span>Timeless Design</span>
+      <span class="marquee-dot">·</span>
+      <span>Ethical Craft</span>
+      <span class="marquee-dot">·</span>
+      <span>Inner Elegance</span>
+      <span class="marquee-dot">·</span>
+      <span>Premium Quality</span>
+      <span class="marquee-dot">·</span>
+      <span>Timeless Design</span>
+      <span class="marquee-dot">·</span>
+      <span>Ethical Craft</span>
+      <span class="marquee-dot">·</span>
+      <span>Inner Elegance</span>
+      <span class="marquee-dot">·</span>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       INTRO / ABOUT SECTION
+  ============================================================ -->
+  <section class="intro" id="about">
+    <div class="container">
+      <div class="intro-grid">
+        <div class="intro-left reveal">
+          <span class="section-tag">Our Essence</span>
+          <h2>More Than<br>What Meets<br>The Surface</h2>
+        </div>
+        <div class="intro-right reveal" style="transition-delay: 0.15s;">
+          <p class="intro-text">
+            Zavera is more than fashion. It is a reflection of inner elegance, designed for women who carry
+            confidence in the quietest way. Our pieces are crafted to mirror the silent strength of the
+            ocean's depths — resilient, profound, and timelessly beautiful.
+          </p>
+          <a href="#about" class="link-gold">Discover Our Story <span>→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       COLLECTION SECTION
+  ============================================================ -->
+  <section class="collection" id="collection">
+    <div class="container">
+      <div class="collection-header reveal">
+        <div class="collection-header-left">
+          <span class="section-tag">Collection</span>
+          <div class="filter-links">
+            <a href="#" class="filter-btn active" data-filter="all">All</a>
+            <a href="#" class="filter-btn" data-filter="Tops">Tops</a>
+            <a href="#" class="filter-btn" data-filter="Bottoms">Bottoms</a>
+            <a href="#" class="filter-btn" data-filter="Dresses">Dresses</a>
+            <a href="#" class="filter-btn" data-filter="Bags">Bags</a>
+          </div>
+        </div>
+        <a href="#collection" class="read-more">View All <span>→</span></a>
+      </div>
+
+      <!-- Product Grid (diisi oleh JS dari API) -->
+      <div class="product-grid" id="product-grid">
+        <!-- Loading skeleton -->
+        <div class="product-skeleton"></div>
+        <div class="product-skeleton"></div>
+        <div class="product-skeleton"></div>
+        <div class="product-skeleton"></div>
+      </div>
+
+      <!-- Empty state -->
+      <div class="empty-products" id="empty-products" style="display:none;">
+        <p>No products found in this category.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       JOURNAL SECTION
+  ============================================================ -->
+  <section class="journal" id="journal">
+    <div class="container">
+      <div class="journal-text-only reveal">
+        <span class="section-tag">Journal</span>
+        <h2>The Art of Wearing Silence</h2>
+        <p class="journal-text">
+          There is a kind of beauty that does not announce itself. It moves quietly, like water in the deep —
+          certain of its purpose, unhurried in its grace. This is the Zavera woman.
+        </p>
+        <p class="journal-text">
+          In our latest editorial, we explore how stillness becomes the most powerful statement a woman can make —
+          through fabric, through posture, through the quiet confidence of knowing who she is.
+        </p>
+        <a href="#journal" class="btn btn-outline btn-sm">Read the Story</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FEATURES / PILLARS
+  ============================================================ -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="features-grid">
+        <div class="feature-card reveal">
+          <div class="feature-icon"><i data-lucide="gem"></i></div>
+          <h3>Premium Materials</h3>
+          <p>We source only the finest silk, crepe, and woven fabrics — chosen for their hand-feel, drape, and enduring
+            quality.</p>
+        </div>
+        <div class="feature-card reveal" style="transition-delay: 0.1s;">
+          <div class="feature-icon"><i data-lucide="feather"></i></div>
+          <h3>Timeless Design</h3>
+          <p>Our aesthetic transcends trends, focusing on silhouettes and proportions that remain elegant across
+            seasons.</p>
+        </div>
+        <div class="feature-card reveal" style="transition-delay: 0.2s;">
+          <div class="feature-icon"><i data-lucide="leaf"></i></div>
+          <h3>Ethical Craft</h3>
+          <p>Every Zavera garment is made with deep respect for the artisans who craft it and the world they inhabit.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TESTIMONIALS
+  ============================================================ -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="testimonials-inner reveal">
+        <span class="section-tag">Voices of Elegance</span>
+        <div class="testimonial-quote">
+          <p>"Zavera redefined my wardrobe. The silk quality is unparalleled — wearing these pieces feels like a second
+            skin of confidence."</p>
+        </div>
+        <span class="testimonial-author">— Eleanor R., Milan</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT / SOCIAL CTA
+  ============================================================ -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-card reveal">
+          <i data-lucide="message-circle"></i>
+          <h3>WhatsApp</h3>
+          <p>Chat directly with our personal stylist</p>
+          <a href="https://wa.me/yournumber" class="btn btn-outline btn-sm" target="_blank">Connect Now</a>
+        </div>
+        <div class="contact-card reveal" style="transition-delay: 0.1s;">
+          <i data-lucide="instagram"></i>
+          <h3>Instagram</h3>
+          <p>Follow our visual journey and editorials</p>
+          <a href="https://instagram.com/zavera" class="btn btn-outline btn-sm" target="_blank">Follow Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       NEWSLETTER
+  ============================================================ -->
+  <section class="newsletter reveal">
+    <div class="container">
+      <div class="newsletter-box">
+        <span class="section-tag">Be the first to know</span>
+        <h2>Join The Depth</h2>
+        <p>Sign up for early access to new collections, exclusive offers, and the latest from the Zavera Journal.</p>
+        <form class="newsletter-form" id="newsletter-form">
+          <input type="email" id="newsletter-email" placeholder="Your email address" required autocomplete="email">
+          <button type="submit">Join</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">ZAVÉRA</div>
+          <p>© 2026 Zavera. All Rights Reserved.<br>Crafted with a focus on enduring luxury and the beauty of depth.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="#collection">All Products</a></li>
+            <li><a href="#collection">Tops</a></li>
+            <li><a href="#collection">Bottoms</a></li>
+            <li><a href="#collection">Dresses</a></li>
+            <li><a href="#collection">Bags</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>About</h4>
+          <ul>
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#features">Philosophy</a></li>
+            <li><a href="#features">Craftsmanship</a></li>
+            <li><a href="#">Sustainability</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Help</h4>
+          <ul>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Shipping &amp; Returns</a></li>
+            <li><a href="#">Size Guide</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Follow</h4>
+          <ul>
+            <li><a href="#" target="_blank">Instagram</a></li>
+            <li><a href="#" target="_blank">Pinterest</a></li>
+            <li><a href="#" target="_blank">TikTok</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Privacy Policy · Terms of Service</p>
+        <p>Designed with Elegance by Zavera Studio</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       PRODUCT MODAL
+  ============================================================ -->
+  <div class="modal-overlay" id="product-modal-overlay" role="dialog" aria-modal="true">
+    <div class="product-modal">
+      <button class="close-modal" id="close-modal" aria-label="Close"><i data-lucide="x"></i></button>
+      <div class="modal-img">
+        <img src="" alt="" id="modal-image">
+      </div>
+      <div class="modal-details">
+        <span class="section-tag" id="modal-tag">Collection</span>
+        <h2 id="modal-title">Product Name</h2>
+        <p class="modal-price" id="modal-price">IDR 0</p>
+        <p class="modal-desc" id="modal-desc">Product description.</p>
+        <div class="size-selector">
+          <h4>Select Size</h4>
+          <div class="size-options">
+            <button class="size-btn">S</button>
+            <button class="size-btn active">M</button>
+            <button class="size-btn">L</button>
+            <button class="size-btn">XL</button>
+          </div>
+        </div>
+        <div class="modal-actions">
+          <button class="modal-add-btn" id="modal-add-to-cart">Add to Cart</button>
+          <button class="modal-buy-btn" id="modal-buy-now">Buy Now</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       CART DRAWER
+  ============================================================ -->
+  <div class="cart-drawer" id="cart-drawer" role="dialog" aria-label="Shopping cart">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button id="close-cart" aria-label="Close cart"><i data-lucide="x"></i></button>
+    </div>
+    <div class="cart-items" id="cart-items-container">
+      <div class="empty-cart-msg">Your cart is empty.</div>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total</span>
+        <span id="cart-total-amount">IDR 0</span>
+      </div>
+      <button class="checkout-btn" id="checkout-btn">Checkout via WhatsApp</button>
+    </div>
+  </div>
+  <div class="cart-overlay" id="cart-overlay"></div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast"></div>
+
+  <!-- Scripts -->
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+
+</html>
